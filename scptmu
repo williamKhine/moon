@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+source_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
+host=pkhine@moon.cs.torontomu.ca
+
+shopt -s dotglob
+rsync -rlpt --ignore-times --progress -- "$source_dir"/* "$host:/home/pkhine/"
+
+ssh "$host" 'bash -s' <<'REMOTE'
+set -euo pipefail
+cd -- /home/pkhine
+
+find public_html -type d -exec chmod 711 {} +
+find public_html -type f -exec chmod 644 {} +
+
+# The repository uses cgi-bin. Also support cgi_bin if present.
+for cgi_dir in cgi_bin cgi-bin public_html/cgi_bin public_html/cgi-bin; do
+  if [[ -d "$cgi_dir" && ! -L "$cgi_dir" ]]; then
+    find "$cgi_dir" \( -type d -o -type f \) -exec chmod 711 {} +
+  fi
+done
+REMOTE
