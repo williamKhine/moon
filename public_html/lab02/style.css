@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #006666;
+  --surface: #ffffff;
+  --spacing: 20px;
+}
+
+body {
+  margin: 0;
+  color: #222222;
+  background: var(--surface);
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+header {
+  padding: var(--spacing);
+  background: linear-gradient(to right, #e6f2f2, var(--surface));
+  border-bottom: 1px solid #cccccc;
+}
+
+h1,
+h2 {
+  color: var(--primary);
+  margin: 0 0 10px 0;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 21px;
+}
+
+p {
+  margin: 0 0 10px 0;
+}
+
+a {
+  color: var(--primary);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing);
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+main {
+  max-width: 800px;
+  margin: var(--spacing) auto;
+  padding: 0 var(--spacing);
+}
+
+section {
+  margin-bottom: var(--spacing);
+}
+
+#about {
+  border: 1px solid #cccccc;
+  padding: var(--spacing);
+}
+
+li + li {
+  margin-top: 5px;
+}
+
+nav li + li {
+  margin-top: 0;
+}
+
+.code-icon {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.photo-space {
+  position: relative;
+  height: 360px;
+  margin-bottom: var(--spacing);
+}
+
+.photo-section {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+figure {
+  margin: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+figcaption {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.personal-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing);
+  margin-top: var(--spacing);
+}
+
+.personal-photos figure {
+  flex: 1 1 250px;
+  min-width: 0;
+}
+
+.personal-photos img {
+  height: auto;
+}
+
+.contact {
+  padding: var(--spacing);
+  background-image:
+    linear-gradient(#fffffff2, #fffffff2),
+    url("../lab01/images/yukon_river_flowing_through_the_boreal_forest.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+footer {
+  padding: var(--spacing);
+  border-top: 1px solid #cccccc;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  :root {
+    --spacing: 15px;
+  }
+}
