@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A responsive pet adoption page for CPS530 Lab 03." />
+    <title>Pet Adoption | Lab 03 — Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-white font-sans text-gray-900">
+    <header class="border-b border-gray-300 bg-teal-50 p-4">
+      <h1 class="mb-2 text-2xl font-bold text-teal-800">Pet Adoption</h1>
+      <p>CPS530 — Lab 03 (Tailwind CSS)</p>
+      <nav class="mt-3" aria-label="Main navigation">
+        <ul class="flex flex-wrap gap-4">
+          <li>
+            <a class="text-teal-700 underline hover:text-teal-900" href="#animals">Animals</a>
+          </li>
+          <li>
+            <a class="text-teal-700 underline hover:text-teal-900" href="#adoption">Adoption</a>
+          </li>
+          <li>
+            <a class="text-teal-700 underline hover:text-teal-900" href="../">Lab 03</a>
+          </li>
+          <li>
+            <a class="text-teal-700 underline hover:text-teal-900" href="../../">Home</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="mx-auto max-w-5xl space-y-6 p-4">
+      <section class="space-y-2" aria-labelledby="about-title">
+        <h2 id="about-title" class="mb-3 text-xl font-bold text-teal-800">About</h2>
+        <p>
+          Browse domestic pets and exotic animals. Cats, dogs, and rabbits can be adopted. Exotic
+          animals are supported through sanctuary sponsorship.
+        </p>
+        <p>This is a fictional website for Lab 03. These are not real adoption listings.</p>
+      </section>
+      <section id="animals" aria-labelledby="animals-title">
+        <h2 id="animals-title" class="mb-3 text-xl font-bold text-teal-800">Available Animals</h2>
+        <div class="grid gap-4 sm:grid-cols-2 md:gap-6 lg:grid-cols-3">
+          <article
+            id="pet-maple"
+            class="border border-gray-300 transition-all duration-300 transform hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          >
+            <img
+              class="h-52 w-full object-cover"
+              src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+              alt="A golden retriever holding a flower"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="space-y-2 p-4">
+              <h3 class="text-lg font-bold">Maple</h3>
+              <p><span class="text-sm text-gray-600">Companion</span></p>
+              <p class="text-sm">Golden retriever | 2 years | Female</p>
+              <p>Friendly dog that enjoys walks and playing outside.</p>
+              <a
+                class="inline-block bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-900"
+                href="#adoption"
+                >Adopt Maple</a
+              >
+            </div>
+          </article>
+          <article
+            id="pet-cleo"
+            class="border border-gray-300 transition-all duration-300 transform hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          >
+            <img
+              class="h-52 w-full object-cover"
+              src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba"
+              alt="A black and white cat"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="space-y-2 p-4">
+              <h3 class="text-lg font-bold">Cleo</h3>
+              <p><span class="text-sm text-gray-600">Companion</span></p>
+              <p class="text-sm">Domestic shorthair | 3 years | Female</p>
+              <p>Quiet indoor cat that enjoys sunny windows and naps.</p>
+              <a
+                class="inline-block bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-900"
+                href="#adoption"
+                >Adopt Cleo</a
+              >
+            </div>
+          </article>
+          <article
+            id="pet-clover"
+            class="border border-gray-300 transition-all duration-300 transform hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          >
+            <img
+              class="h-52 w-full object-cover"
+              src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308"
+              alt="A white rabbit in grass"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="space-y-2 p-4">
+              <h3 class="text-lg font-bold">Clover</h3>
+              <p><span class="text-sm text-gray-600">Companion</span></p>
+              <p class="text-sm">Rabbit | 1 year | Male</p>
+              <p>Gentle rabbit that needs an indoor space and plenty of hay.</p>
+              <a
+                class="inline-block bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-900"
+                href="#adoption"
+                >Adopt Clover</a
+              >
+            </div>
+          </article>
+          <article
+            id="pet-juniper"
+            class="border border-gray-300 transition-all duration-300 transform hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          >
+            <img
+              class="h-52 w-full object-cover"
+              src="https://images.unsplash.com/photo-1547721064-da6cfb341d50"
+              alt="A giraffe"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="space-y-2 p-4">
+              <h3 class="text-lg font-bold">Juniper</h3>
+              <p><span class="text-sm text-gray-600">Sanctuary</span></p>
+              <p class="text-sm">Giraffe | 5 years | Female</p>
+              <p>Sanctuary resident that needs a large habitat and specialist care.</p>
+              <a
+                class="inline-block bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-900"
+                href="#adoption"
+                >Sponsor Juniper</a
+              >
+            </div>
+          </article>
+          <article
+            id="pet-ash"
+            class="border border-gray-300 transition-all duration-300 transform hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          >
+            <img
+              class="h-52 w-full object-cover"
+              src="https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80"
+              alt="A koala resting in a tree"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="space-y-2 p-4">
+              <h3 class="text-lg font-bold">Ash</h3>
+              <p><span class="text-sm text-gray-600">Sanctuary</span></p>
+              <p class="text-sm">Koala | 4 years | Male</p>
+              <p>Sanctuary resident supported through habitat care and fresh eucalyptus.</p>
+              <a
+                class="inline-block bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-900"
+                href="#adoption"
+                >Sponsor Ash</a
+              >
+            </div>
+          </article>
+          <article
+            id="pet-fern"
+            class="border border-gray-300 transition-all duration-300 transform hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+          >
+            <img
+              class="h-52 w-full object-cover"
+              src="https://images.unsplash.com/photo-1474511320723-9a56873867b5"
+              alt="A red fox"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="space-y-2 p-4">
+              <h3 class="text-lg font-bold">Fern</h3>
+              <p><span class="text-sm text-gray-600">Sanctuary</span></p>
+              <p class="text-sm">Red fox | 2 years | Female</p>
+              <p>Curious sanctuary resident that needs space and enrichment.</p>
+              <a
+                class="inline-block bg-teal-700 px-3 py-2 text-sm text-white hover:bg-teal-900"
+                href="#adoption"
+                >Sponsor Fern</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="adoption" aria-labelledby="adoption-title">
+        <h2 id="adoption-title" class="mb-3 text-xl font-bold text-teal-800">
+          Adoption and Sponsorship
+        </h2>
+        <ol class="list-decimal space-y-2 pl-5">
+          <li>Choose an animal and read about its needs.</li>
+          <li>
+            For domestic pets, contact a licensed rescue to discuss your home, arrange a meeting,
+            and learn about the adoption process.
+          </li>
+          <li>
+            For exotic animals, contact a qualified sanctuary about sponsorship. The animal stays at
+            the sanctuary.
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer class="border-t border-gray-300 p-4 text-sm">
+      <p>William Khine | 501164722 | Fall 2026</p>
+      <nav aria-label="Lab versions">
+        <a class="text-teal-700 underline hover:text-teal-900" href="../a/">Pure CSS</a> |
+        <a class="text-teal-700 underline hover:text-teal-900" href="../b/">Bootstrap 5</a>
+        |
+        <a class="text-teal-700 underline hover:text-teal-900" href="../c/" aria-current="page"
+          >Tailwind CSS</a
+        >
+      </nav>
+    </footer>
+  </body>
+</html>

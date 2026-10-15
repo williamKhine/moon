@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A responsive pet adoption page for CPS530 Lab 03." />
+    <title>Pet Adoption | Lab 03 — Bootstrap 5</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+  </head>
+  <body>
+    <header class="bg-light border-bottom p-3">
+      <h1 class="h3">Pet Adoption</h1>
+      <p>CPS530 — Lab 03 (Bootstrap 5)</p>
+      <nav class="navbar navbar-expand" aria-label="Main navigation">
+        <ul class="navbar-nav flex-row flex-wrap gap-3">
+          <li><a href="#animals">Animals</a></li>
+          <li><a href="#adoption">Adoption</a></li>
+          <li><a href="../">Lab 03</a></li>
+          <li><a href="../../">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container my-4">
+      <section class="mb-4" aria-labelledby="about-title">
+        <h2 id="about-title" class="h4 mb-3">About</h2>
+        <p>
+          Browse domestic pets and exotic animals. Cats, dogs, and rabbits can be adopted. Exotic
+          animals are supported through sanctuary sponsorship.
+        </p>
+        <p>This is a fictional website for Lab 03. These are not real adoption listings.</p>
+      </section>
+      <section class="mb-4" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="h4 mb-3">Featured Animals</h2>
+        <div
+          id="featured-pets"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+          data-bs-pause="false"
+          aria-label="Featured animals"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <figure class="m-0">
+                <img
+                  class="w-100 d-block"
+                  style="height: clamp(360px, 55vw, 560px); object-fit: cover"
+                  src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+                  alt="A golden retriever holding a flower"
+                  width="900"
+                  height="675"
+                  loading="lazy"
+                />
+                <figcaption class="py-2"><strong>Maple</strong> — Golden retriever</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-item">
+              <figure class="m-0">
+                <img
+                  class="w-100 d-block"
+                  style="height: clamp(360px, 55vw, 560px); object-fit: cover"
+                  src="https://images.unsplash.com/photo-1547721064-da6cfb341d50"
+                  alt="A giraffe"
+                  width="900"
+                  height="675"
+                  loading="lazy"
+                />
+                <figcaption class="py-2"><strong>Juniper</strong> — Giraffe</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-item">
+              <figure class="m-0">
+                <img
+                  class="w-100 d-block"
+                  style="height: clamp(360px, 55vw, 560px); object-fit: cover"
+                  src="https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80"
+                  alt="A koala resting in a tree"
+                  width="900"
+                  height="675"
+                  loading="lazy"
+                />
+                <figcaption class="py-2"><strong>Ash</strong> — Koala</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="d-flex flex-wrap gap-2 mt-2">
+            <button
+              class="btn btn-outline-secondary btn-sm"
+              type="button"
+              data-bs-target="#featured-pets"
+              data-bs-slide="prev"
+              aria-label="Previous featured animal"
+            >
+              Previous
+            </button>
+            <button
+              class="btn btn-outline-secondary btn-sm"
+              type="button"
+              data-bs-target="#featured-pets"
+              data-bs-slide="next"
+              aria-label="Next featured animal"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="mb-4" id="animals" aria-labelledby="animals-title">
+        <h2 id="animals-title" class="h4 mb-3">Available Animals</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article id="pet-maple" class="card h-100">
+              <img
+                class="card-img-top"
+                style="height: 240px; object-fit: cover"
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+                alt="A golden retriever holding a flower"
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Maple</h3>
+                <p><span class="badge text-bg-secondary">Companion</span></p>
+                <p class="small text-secondary">Golden retriever | 2 years | Female</p>
+                <p>Friendly dog that enjoys walks and playing outside.</p>
+                <a class="btn btn-primary" href="#adoption">Adopt Maple</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article id="pet-cleo" class="card h-100">
+              <img
+                class="card-img-top"
+                style="height: 240px; object-fit: cover"
+                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba"
+                alt="A black and white cat"
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Cleo</h3>
+                <p><span class="badge text-bg-secondary">Companion</span></p>
+                <p class="small text-secondary">Domestic shorthair | 3 years | Female</p>
+                <p>Quiet indoor cat that enjoys sunny windows and naps.</p>
+                <a class="btn btn-primary" href="#adoption">Adopt Cleo</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article id="pet-clover" class="card h-100">
+              <img
+                class="card-img-top"
+                style="height: 240px; object-fit: cover"
+                src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308"
+                alt="A white rabbit in grass"
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Clover</h3>
+                <p><span class="badge text-bg-secondary">Companion</span></p>
+                <p class="small text-secondary">Rabbit | 1 year | Male</p>
+                <p>Gentle rabbit that needs an indoor space and plenty of hay.</p>
+                <a class="btn btn-primary" href="#adoption">Adopt Clover</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article id="pet-juniper" class="card h-100">
+              <img
+                class="card-img-top"
+                style="height: 240px; object-fit: cover"
+                src="https://images.unsplash.com/photo-1547721064-da6cfb341d50"
+                alt="A giraffe"
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Juniper</h3>
+                <p><span class="badge text-bg-secondary">Sanctuary</span></p>
+                <p class="small text-secondary">Giraffe | 5 years | Female</p>
+                <p>Sanctuary resident that needs a large habitat and specialist care.</p>
+                <a class="btn btn-primary" href="#adoption">Sponsor Juniper</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article id="pet-ash" class="card h-100">
+              <img
+                class="card-img-top"
+                style="height: 240px; object-fit: cover"
+                src="https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80"
+                alt="A koala resting in a tree"
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Ash</h3>
+                <p><span class="badge text-bg-secondary">Sanctuary</span></p>
+                <p class="small text-secondary">Koala | 4 years | Male</p>
+                <p>Sanctuary resident supported through habitat care and fresh eucalyptus.</p>
+                <a class="btn btn-primary" href="#adoption">Sponsor Ash</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article id="pet-fern" class="card h-100">
+              <img
+                class="card-img-top"
+                style="height: 240px; object-fit: cover"
+                src="https://images.unsplash.com/photo-1474511320723-9a56873867b5"
+                alt="A red fox"
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title h5">Fern</h3>
+                <p><span class="badge text-bg-secondary">Sanctuary</span></p>
+                <p class="small text-secondary">Red fox | 2 years | Female</p>
+                <p>Curious sanctuary resident that needs space and enrichment.</p>
+                <a class="btn btn-primary" href="#adoption">Sponsor Fern</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="mb-4" id="adoption" aria-labelledby="adoption-title">
+        <h2 id="adoption-title" class="h4 mb-3">Adoption and Sponsorship</h2>
+        <ol>
+          <li>Choose an animal and read about its needs.</li>
+          <li>
+            For domestic pets, contact a licensed rescue to discuss your home, arrange a meeting,
+            and learn about the adoption process.
+          </li>
+          <li>
+            For exotic animals, contact a qualified sanctuary about sponsorship. The animal stays at
+            the sanctuary.
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer class="border-top p-3 small">
+      <p>William Khine | 501164722 | Fall 2026</p>
+      <nav aria-label="Lab versions">
+        <a href="../a/">Pure CSS</a> | <a href="../b/" aria-current="page">Bootstrap 5</a> |
+        <a href="../c/">Tailwind CSS</a>
+      </nav>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+/* Only image sizing needs custom CSS; Bootstrap handles the rest. */
+.card-img-top {
+  height: 240px;
+  object-fit: cover;
+}
+
+.feature-photo {
+  height: clamp(360px, 55vw, 560px);
+  object-fit: cover;
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A responsive pet adoption page for CPS530 Lab 03." />
+    <title>Pet Adoption | Lab 03 — Pure CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Pet Adoption</h1>
+      <p>CPS530 — Lab 03 (Pure CSS)</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#animals">Animals</a></li>
+          <li><a href="#adoption">Adoption</a></li>
+          <li><a href="../">Lab 03</a></li>
+          <li><a href="../../">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>
+          Browse domestic pets and exotic animals. Cats, dogs, and rabbits can be adopted. Exotic
+          animals are supported through sanctuary sponsorship.
+        </p>
+        <p>This is a fictional website for Lab 03. These are not real adoption listings.</p>
+      </section>
+      <section id="animals" aria-labelledby="animals-title">
+        <h2 id="animals-title">Available Animals</h2>
+        <div class="pet-grid">
+          <article id="pet-maple" class="pet">
+            <img
+              class="pet-photo"
+              src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+              alt="A golden retriever holding a flower"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="pet-body">
+              <h3>Maple</h3>
+              <p><span class="badge">Companion</span></p>
+              <p class="meta">Golden retriever | 2 years | Female</p>
+              <p class="description">Friendly dog that enjoys walks and playing outside.</p>
+              <a class="button" href="#adoption">Adopt Maple</a>
+            </div>
+          </article>
+          <article id="pet-cleo" class="pet">
+            <img
+              class="pet-photo"
+              src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba"
+              alt="A black and white cat"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="pet-body">
+              <h3>Cleo</h3>
+              <p><span class="badge">Companion</span></p>
+              <p class="meta">Domestic shorthair | 3 years | Female</p>
+              <p class="description">Quiet indoor cat that enjoys sunny windows and naps.</p>
+              <a class="button" href="#adoption">Adopt Cleo</a>
+            </div>
+          </article>
+          <article id="pet-clover" class="pet">
+            <img
+              class="pet-photo"
+              src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308"
+              alt="A white rabbit in grass"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="pet-body">
+              <h3>Clover</h3>
+              <p><span class="badge">Companion</span></p>
+              <p class="meta">Rabbit | 1 year | Male</p>
+              <p class="description">Gentle rabbit that needs an indoor space and plenty of hay.</p>
+              <a class="button" href="#adoption">Adopt Clover</a>
+            </div>
+          </article>
+          <article id="pet-juniper" class="pet">
+            <img
+              class="pet-photo"
+              src="https://images.unsplash.com/photo-1547721064-da6cfb341d50"
+              alt="A giraffe"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="pet-body">
+              <h3>Juniper</h3>
+              <p><span class="badge">Sanctuary</span></p>
+              <p class="meta">Giraffe | 5 years | Female</p>
+              <p class="description">
+                Sanctuary resident that needs a large habitat and specialist care.
+              </p>
+              <a class="button" href="#adoption">Sponsor Juniper</a>
+            </div>
+          </article>
+          <article id="pet-ash" class="pet">
+            <img
+              class="pet-photo"
+              src="https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80"
+              alt="A koala resting in a tree"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="pet-body">
+              <h3>Ash</h3>
+              <p><span class="badge">Sanctuary</span></p>
+              <p class="meta">Koala | 4 years | Male</p>
+              <p class="description">
+                Sanctuary resident supported through habitat care and fresh eucalyptus.
+              </p>
+              <a class="button" href="#adoption">Sponsor Ash</a>
+            </div>
+          </article>
+          <article id="pet-fern" class="pet">
+            <img
+              class="pet-photo"
+              src="https://images.unsplash.com/photo-1474511320723-9a56873867b5"
+              alt="A red fox"
+              width="900"
+              height="675"
+              loading="lazy"
+            />
+            <div class="pet-body">
+              <h3>Fern</h3>
+              <p><span class="badge">Sanctuary</span></p>
+              <p class="meta">Red fox | 2 years | Female</p>
+              <p class="description">Curious sanctuary resident that needs space and enrichment.</p>
+              <a class="button" href="#adoption">Sponsor Fern</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="adoption" aria-labelledby="adoption-title">
+        <h2 id="adoption-title">Adoption and Sponsorship</h2>
+        <ol>
+          <li>Choose an animal and read about its needs.</li>
+          <li>
+            For domestic pets, contact a licensed rescue to discuss your home, arrange a meeting,
+            and learn about the adoption process.
+          </li>
+          <li>
+            For exotic animals, contact a qualified sanctuary about sponsorship. The animal stays at
+            the sanctuary.
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer>
+      <p>William Khine | 501164722 | Fall 2026</p>
+      <nav aria-label="Lab versions">
+        <a href="../a/" aria-current="page">Pure CSS</a> | <a href="../b/">Bootstrap 5</a> |
+        <a href="../c/">Tailwind CSS</a>
+      </nav>
+    </footer>
+  </body>
+</html>
