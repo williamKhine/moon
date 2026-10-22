@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>William Khine | Lab 04</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="script.js"></script>
+  </head>
+  <body class="bg-white font-sans text-gray-900">
+    <header class="border-b border-gray-300 bg-teal-50 p-4">
+      <h1 class="mb-2 text-2xl font-bold text-teal-800">William Khine</h1>
+      <p>CPS530 - Lab 04: Client-Side Programming with JavaScript</p>
+      <nav class="mt-3" aria-label="Main navigation">
+        <ul class="flex flex-wrap gap-4">
+          <li>
+            <a href="../" class="text-teal-700 underline hover:text-teal-900">Home</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="mx-auto max-w-5xl space-y-6 p-4">
+      <noscript><p>Please enable JavaScript to see the results.</p></noscript>
+      <section id="timeline" class="border border-gray-300 p-4" aria-labelledby="timeline-heading">
+        <h2 id="timeline-heading" class="mb-3 text-xl font-bold text-teal-800">
+          Problem 1: Event Timeline and Date Calculator
+        </h2>
+        <p class="mb-3">Days remaining or elapsed for each event, based on today's date.</p>
+        <script>
+          writeEventTimeline();
+        </script>
+      </section>
+      <section
+        id="palindromes"
+        class="border border-gray-300 p-4"
+        aria-labelledby="palindrome-heading"
+      >
+        <h2 id="palindrome-heading" class="mb-3 text-xl font-bold text-teal-800">
+          Problem 2: Palindrome Evaluator
+        </h2>
+        <p class="mb-3">Each string is checked without spaces, punctuation, or letter case.</p>
+        <script>
+          writePalindromeResults();
+        </script>
+      </section>
+    </main>
+    <footer class="border-t border-gray-300 p-4 text-sm">
+      <p>William Khine | 501164722 | Fall 2026</p>
+    </footer>
+  </body>
+</html>
