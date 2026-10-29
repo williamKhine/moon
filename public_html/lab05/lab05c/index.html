@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 05c | Vue 3 Animated Image Card | William Khine</title>
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  </head>
+  <body>
+    <header>
+      <h1>William Khine</h1>
+      <p>CPS530 — Lab 05c: Vue 3 Animated Image Card</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../">Lab 05</a></li>
+          <li><a href="../lab05a/">Part A</a></li>
+          <li><a href="../lab05b/">Part B</a></li>
+          <li><a href="../lab05c/" aria-current="page">Part C</a></li>
+          <li><a href="../lab05d/">Part D</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <noscript><p>Please enable JavaScript to use these interactive examples.</p></noscript>
+      <section id="app" v-cloak>
+        <h2>Image Expansion</h2>
+        <p>Click the image to enlarge it. Click the close button to reduce it.</p>
+        <div class="image-stage">
+          <div class="image-card" :class="{ expanded: expanded }" @keydown.esc="closeImage">
+            <button
+              ref="thumbnail"
+              class="image-button"
+              type="button"
+              @click="openImage"
+              :disabled="expanded"
+              :aria-expanded="expanded"
+              aria-controls="image-description"
+              aria-label="Expand the Yukon River photo"
+            >
+              <img
+                src="../../lab01/images/yukon_river_flowing_through_the_boreal_forest.jpg"
+                alt="The Yukon River winding through green boreal forest beneath a wide sky"
+              />
+            </button>
+            <transition name="fade">
+              <div v-if="expanded" id="image-description" class="overlay">
+                <div class="caption">
+                  <h3>The Yukon River</h3>
+                  <p>The Yukon River flowing through boreal forest.</p>
+                </div>
+                <button
+                  ref="close"
+                  class="close"
+                  type="button"
+                  @click="closeImage"
+                  aria-label="Close expanded image"
+                >
+                  <span class="material-icons" aria-hidden="true">close</span>
+                </button>
+              </div>
+            </transition>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer><p>William Khine | 501164722 | Fall 2026</p></footer>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.prod.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 05a | Vanilla JS & jQuery | William Khine</title>
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>William Khine</h1>
+      <p>CPS530 — Lab 05a: Vanilla JS & jQuery</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../">Lab 05</a></li>
+          <li><a href="../lab05a/" aria-current="page">Part A</a></li>
+          <li><a href="../lab05b/">Part B</a></li>
+          <li><a href="../lab05c/">Part C</a></li>
+          <li><a href="../lab05d/">Part D</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <noscript><p>Please enable JavaScript to use these interactive examples.</p></noscript>
+      <section>
+        <h2>Form Validation and Curved Text</h2>
+        <p>Enter your details to display them along a curved path.</p>
+        <form id="contact-form" novalidate>
+          <div>
+            <label for="name">Name</label
+            ><input
+              id="name"
+              name="name"
+              autocomplete="name"
+              maxlength="60"
+              required
+              aria-describedby="name-hint"
+            />
+            <p class="hint" id="name-hint">Letters and spaces only.</p>
+          </div>
+          <div>
+            <label for="address">Address</label
+            ><input
+              id="address"
+              name="address"
+              autocomplete="street-address"
+              maxlength="120"
+              required
+            />
+          </div>
+          <div>
+            <label for="phone">Phone number</label
+            ><input
+              id="phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              placeholder="(416) 555-5555"
+              required
+              aria-describedby="phone-hint"
+            />
+            <p class="hint" id="phone-hint">
+              Use exactly (XXX) XXX-XXXX, including parentheses and the space.
+            </p>
+          </div>
+          <button type="submit">Submit / Display</button>
+          <p id="error" role="alert"></p>
+        </form>
+      </section>
+      <section id="result" hidden aria-labelledby="result-title">
+        <h2 id="result-title">Output</h2>
+        <div id="curves" aria-hidden="true"></div>
+      </section>
+      <p id="announcement" class="sr-only" role="status"></p>
+    </main>
+    <footer><p>William Khine | 501164722 | Fall 2026</p></footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <!-- Arctext by Codrops (MIT): https://tympanus.net/codrops/2012/01/24/arctext-js-curving-text-with-css3-and-jquery/ -->
+    <script src="https://cdn.jsdelivr.net/gh/codrops/Arctext@master/js/jquery.arctext.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

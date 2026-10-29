@@ -1,0 +1,49 @@
+form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+form button {
+  justify-self: start;
+}
+#error {
+  color: #a11919;
+  margin: 0;
+}
+[aria-invalid="true"] {
+  border: 2px solid #a11919;
+}
+#result {
+  background: #f2f9f8;
+  text-align: center;
+}
+.arc-row {
+  padding: 15px 0 65px;
+}
+.arc {
+  display: inline-block;
+  white-space: nowrap;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: clamp(18px, 4vw, 36px);
+  line-height: 1.2;
+}
+.arc-name {
+  color: #006666;
+}
+.arc-address {
+  color: #75411d;
+}
+.arc-phone {
+  color: #4b4385;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

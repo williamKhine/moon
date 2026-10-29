@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 05d | Alpine.js Character Counter | William Khine</title>
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>William Khine</h1>
+      <p>CPS530 — Lab 05d: Alpine.js Character Counter</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../">Lab 05</a></li>
+          <li><a href="../lab05a/">Part A</a></li>
+          <li><a href="../lab05b/">Part B</a></li>
+          <li><a href="../lab05c/">Part C</a></li>
+          <li><a href="../lab05d/" aria-current="page">Part D</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <noscript><p>Please enable JavaScript to use these interactive examples.</p></noscript>
+      <section x-data="{ message: '', limit: 160, showPreview: true }" x-cloak>
+        <h2>Character Counter</h2>
+        <p>Enter up to 160 characters. The text and character count update as you type.</p>
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          x-ref="messageInput"
+          rows="4"
+          x-model="message"
+          :maxlength="limit"
+          placeholder="Enter text here."
+          aria-describedby="character-count"
+        ></textarea>
+        <p id="character-count" class="hint">
+          <span x-text="message.length">0</span> / <span x-text="limit">160</span> characters ·
+          <span x-text="limit - message.length">160</span> remaining
+        </p>
+        <div class="controls">
+          <button
+            type="button"
+            @click="showPreview = !showPreview"
+            :aria-expanded="showPreview"
+            aria-controls="preview"
+            x-text="showPreview ? 'Hide preview' : 'Show preview'"
+          >
+            Hide preview
+          </button>
+          <button
+            type="button"
+            @click="message = ''; $refs.messageInput.focus()"
+            :disabled="message.length === 0"
+          >
+            Reset
+          </button>
+        </div>
+        <div id="preview" class="preview" x-show="showPreview" x-transition.opacity>
+          <h3>Message preview</h3>
+          <p class="mirror" x-text="message || 'No text entered.'"></p>
+        </div>
+        <p class="limit" role="status" x-show="message.length === limit">
+          You have reached the character limit.
+        </p>
+      </section>
+    </main>
+    <footer><p>William Khine | 501164722 | Fall 2026</p></footer>
+  </body>
+</html>

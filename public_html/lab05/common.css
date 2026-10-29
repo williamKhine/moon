@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  padding: 20px;
+  background: #e6f2f2;
+  border-bottom: 1px solid #ccc;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 10px;
+  color: #006666;
+}
+h1 {
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+}
+h2 {
+  font-size: 21px;
+}
+h3 {
+  font-size: 18px;
+}
+p {
+  margin: 0 0 10px;
+}
+a {
+  color: #006666;
+}
+a:hover {
+  color: black;
+}
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 20px;
+  flex: 1;
+}
+section {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+footer {
+  padding: 20px;
+  border-top: 1px solid #ccc;
+  font-size: 14px;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  background: #006666;
+  color: white;
+  border: 1px solid #006666;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background: #004d4d;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #a65b00;
+  outline-offset: 4px;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #777;
+  border-radius: 4px;
+}
+.hint {
+  color: #555;
+  font-size: 0.9rem;
+}
+[hidden],
+[x-cloak],
+[v-cloak] {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
