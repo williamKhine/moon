@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+.lab-form {
+  margin: 0;
+  color: #222;
+  font:
+    16px/1.5 Roboto,
+    Arial,
+    sans-serif;
+}
+.lab-form header {
+  padding: 20px;
+  background: #e6f2f2;
+  border-bottom: 1px solid #ccc;
+}
+.lab-form h1,
+.lab-form h2 {
+  margin: 0 0 10px;
+  color: #006666;
+}
+.lab-form h1 {
+  font-size: 1.75rem;
+}
+.lab-form h2 {
+  font-size: 1.3rem;
+}
+.lab-form header p {
+  margin: 0 0 10px;
+}
+.lab-form a {
+  color: #006666;
+}
+.lab-form main {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+.lab-form section {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.lab-form label {
+  display: block;
+  margin-bottom: 4px;
+}
+.lab-form #city-help {
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+}
+.lab-form input,
+.lab-form select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 16px;
+  font: inherit;
+}
+.lab-form .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.lab-form button {
+  border: 1px solid #006666;
+  padding: 8px 12px;
+  background: #006666;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+.lab-form button:hover {
+  background: #004c4c;
+}
+.lab-form footer {
+  padding: 20px;
+  border-top: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.lab-first h1 {
+  margin: 20px 0;
+  color: #006666;
+  font:
+    700 clamp(2rem, 6vw, 3rem) Roboto,
+    Arial,
+    sans-serif;
+  text-align: center;
+}
+
+.lab-result {
+  margin: 0;
+  color: #222;
+  font:
+    16px/1.5 Roboto,
+    Arial,
+    sans-serif;
+}
+.lab-result main {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+.lab-result article {
+  background: #e6f2f2;
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+}
+.lab-result h1 {
+  color: #006666;
+  margin: 0;
+}
+.lab-result img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto 0;
+}
+.lab-result a {
+  color: #006666;
+}

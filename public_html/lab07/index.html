@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 07 | Perl and ASP | William Khine</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body class="lab-form">
+    <header>
+      <h1>William Khine</h1>
+      <p>CPS530 — Lab 07: Server-Side Programming with Perl and ASP</p>
+      <nav><a href="../">Home</a></nav>
+    </header>
+    <main>
+      <section>
+        <h2>Problem 1: Checking Perl</h2>
+        <a href="https://www2.cs.torontomu.ca/~pkhine/cgi-bin/lab07a.cgi"
+          >Open the first Perl program</a
+        >
+      </section>
+      <section>
+        <h2>Problems 2 and 3: City Form</h2>
+        <form method="post">
+          <label for="city">City name</label>
+          <p id="city-help">Use letters, apostrophes, hyphens, and spaces.</p>
+          <input type="text" id="city" name="city" aria-describedby="city-help" />
+
+          <label for="country">Country</label>
+          <select id="country" name="country">
+            <option>Australia</option>
+            <option>Canada</option>
+            <option>France</option>
+            <option>Germany</option>
+            <option>India</option>
+            <option>Italy</option>
+            <option>Japan</option>
+            <option>Mexico</option>
+            <option>Myanmar</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+          </select>
+
+          <label for="picture">Picture URL</label>
+          <input type="text" id="picture" name="picture" inputmode="url" />
+
+          <div class="buttons">
+            <button
+              type="submit"
+              formaction="https://www2.cs.torontomu.ca/~pkhine/cgi-bin/lab07b.cgi"
+            >
+              Submit to Perl
+            </button>
+            <button type="submit" formaction="http://williamkhine.somee.com/">Submit to ASP</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer>William Khine | 501164722 | Fall 2026</footer>
+  </body>
+</html>
