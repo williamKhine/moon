@@ -1,0 +1,7 @@
+MultiviewsMatch Any
+RewriteEngine On
+RewriteBase /~pkhine/
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(lab09[a-e])/?$ $1.php [L,QSA]

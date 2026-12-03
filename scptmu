@@ -4,8 +4,10 @@ set -euo pipefail
 source_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 host=pkhine@moon.cs.torontomu.ca
 
-shopt -s dotglob
-rsync -rlpt --ignore-times --progress -- "$source_dir"/* "$host:/home/pkhine/"
+rsync -rlpt --ignore-times --progress -- "$source_dir/public_html" "$host:/home/pkhine/"
+if [[ -d "$source_dir/webdev" ]]; then
+  rsync -rlpt --ignore-times --progress -- "$source_dir/webdev" "$host:/home/pkhine/"
+fi
 
 ssh "$host" 'bash -s' <<'REMOTE'
 set -euo pipefail
@@ -13,6 +15,11 @@ cd -- /home/pkhine
 
 find public_html -type d -exec chmod 711 {} +
 find public_html -type f -exec chmod 644 {} +
+
+if [[ -d webdev && ! -L webdev ]]; then
+  find webdev -type d -exec chmod 755 {} +
+  find webdev -type f -exec chmod 644 {} +
+fi
 
 # The repository uses cgi-bin. Also support cgi_bin if present.
 for cgi_dir in cgi_bin cgi-bin public_html/cgi_bin public_html/cgi-bin; do

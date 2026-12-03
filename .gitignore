@@ -1,2 +1,5 @@
 .DS_Store
 /pkhine.cnf
+/webdev/dbconnect.php
+/public_html/lab09/lab09-portal/vendor/
+/public_html/lab09/lab09-portal/.env

@@ -1,0 +1,23 @@
+services:
+  lab09-portal:
+    build: .
+    container_name: cps530-lab09-portal
+    ports:
+      - "127.0.0.1:${PORT:-8080}:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cps530-lab09-cloudflared
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      lab09-portal:
+        condition: service_healthy
+    restart: unless-stopped
